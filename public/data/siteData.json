@@ -102,21 +102,21 @@
       "subtitle": "Relax in Our Stylish Accommodations",
       "cards": [
         {
-          "image": "/images/DSC_0260.jpg",
+          "image": "/images/DSC_0260.JPG",
           "title": "Deluxe Room",
           "price": "From PKR 5,000 / Night",
           "link": "/room/deluxe",
           "linkLabel": "View Details"
         },
         {
-          "image": "/images/DSC_0264.jpg",
+          "image": "/images/DSC_0264.JPG",
           "title": "Executive Room",
           "price": "From PKR 8,000 / Night",
           "link": "/room/family",
           "linkLabel": "View Details"
         },
         {
-          "image": "/images/DSC_0267.jpg",
+          "image": "/images/DSC_0267.JPG",
           "title": "Standard Room",
           "price": "From PKR 9,000 / Night",
           "link": "/room/standard",
@@ -154,10 +154,10 @@
       "title": "Photo Gallery",
       "subtitle": "Explore Our Guest House",
       "images": [
-        "/images/DSC_0236.jpg",
-        "/images/DSC_0266.jpg",
-        "/images/DSC_0263.jpg",
-        "/images/IMG_3424.jpg"
+        "/images/DSC_0236.JPG",
+        "/images/DSC_0266.JPG",
+        "/images/DSC_0263.JPG",
+        "/images/IMG_3424.JPG"
       ]
     },
     "reviews": {
@@ -199,14 +199,14 @@
       "subtitle": "Tips, Travel Guides & Updates",
       "posts": [
         {
-          "image": "/images/IMG_1595.jpg",
+          "image": "/images/IMG_1595.JPG",
           "title": "Discover Comfort and Elegance at Lotus Inn",
           "excerpt": "Explore the most beautiful attractions and must-visit places during...",
           "link": "/rooms",
           "linkLabel": "Read More"
         },
         {
-          "image": "/images/DSC_0271.jpg",
+          "image": "/images/DSC_0271.JPG",
           "title": "Travel Tips for Comfortable Stay",
           "excerpt": "Make your trip stress-free with these simple and effective travel tips.",
           "link": "/amenities",
@@ -234,8 +234,8 @@
     },
     "intro": {
       "images": [
-        "/images/DSC_0233.jpg",
-        "/images/DSC_0232.jpg"
+        "/images/DSC_0233.JPG",
+        "/images/DSC_0232.JPG"
       ],
       "title": "Welcome to Lotus Inn Guest House",
       "text": "Lotus Inn offers a perfect blend of comfort, elegance, and affordability. Located in the heart of Mirpur, we provide a peaceful environment for families, business travelers, and tourists.",
@@ -283,17 +283,17 @@
       "title": "Rooms & Suites",
       "cards": [
         {
-          "image": "/images/DSC_0260.jpg",
+          "image": "/images/DSC_0260.JPG",
           "title": "Deluxe Room",
           "price": "Rs 7,000 / night"
         },
         {
-          "image": "/images/DSC_0266.jpg",
+          "image": "/images/DSC_0266.JPG",
           "title": "Family Room",
           "price": "Rs 9,000 / night"
         },
         {
-          "image": "/images/DSC_0271.jpg",
+          "image": "/images/DSC_0271.JPG",
           "title": "Standard Room",
           "price": "Rs 4,500 / night"
         }
@@ -305,7 +305,7 @@
       "name": "Ahmed Raza"
     },
     "hospitality": {
-      "image": "/images/IMG_3417.jpg",
+      "image": "/images/IMG_3417.JPG",
       "title": "Our Hospitality",
       "text": "We focus on providing excellent service, modern facilities, and a relaxing environment for every guest.",
       "items": [
@@ -317,10 +317,10 @@
     "gallery": {
       "title": "Photo Gallery",
       "images": [
-        "/images/DSC_0271.jpg",
-        "/images/DSC_0267.jpg",
-        "/images/DSC_0260.jpg",
-        "/images/DSC_0242.jpg"
+        "/images/DSC_0271.JPG",
+        "/images/DSC_0267.JPG",
+        "/images/DSC_0260.JPG",
+        "/images/DSC_0242.JPG"
       ]
     }
   },
@@ -349,51 +349,51 @@
     ],
     "images": [
       {
-        "src": "/images/DSC_0271.jpg",
+        "src": "/images/DSC_0271.JPG",
         "category": "room"
       },
       {
-        "src": "/images/DSC_0232.jpg",
+        "src": "/images/DSC_0232.JPG",
         "category": "lobby"
       },
             {
-        "src": "/images/DSC_0242.jpg",
+        "src": "/images/DSC_0242.JPG",
         "category": "lobby"
       },
       {
-        "src": "/images/DSC_0236.jpg",
+        "src": "/images/DSC_0236.JPG",
         "category": "lobby"
       },
             {
-        "src": "/images/DSC_0269.jpg",
+        "src": "/images/DSC_0269.JPG",
         "category": "room"
       },
             {
-        "src": "/images/IMG_3465.jpg",
+        "src": "/images/IMG_3465.JPG",
         "category": "room"
       },
             {
-        "src": "/images/IMG_3471.jpg",
+        "src": "/images/IMG_3471.JPG",
         "category": "room"
       },
       {
-        "src": "/images/DSC_0267.jpg",
+        "src": "/images/DSC_0267.JPG",
         "category": "room"
       },
       {
-        "src": "/images/DSC_0233.jpg",
+        "src": "/images/DSC_0233.JPG",
         "category": "restaurant"
       },
         {
-        "src": "/images/IMG_3424.jpg",
+        "src": "/images/IMG_3424.JPG",
         "category": "restaurant"
       },
         {
-        "src": "/images/IMG_3417.jpg",
+        "src": "/images/IMG_3417.JPG",
         "category": "restaurant"
       },
       {
-        "src": "/images/DSC_0260.jpg",
+        "src": "/images/DSC_0260.JPG",
         "category": "room"
       }
     ],

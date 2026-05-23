@@ -22,7 +22,7 @@
     "masterRooms": [
       {
         "slug": "deluxe",
-        "image": "/images/DSC_0271.jpg",
+        "image": "/images/DSC_0271.JPG",
         "tag": "Twin Room",
         "title": "Twin Bedroom",
         "description": "Comfortable room with two single beds,Wi-Fi,private bath,and LED TV.",
@@ -46,7 +46,7 @@
       },
       {
         "slug": "family",
-        "image": "/images/DSC_0260.jpg",
+        "image": "/images/DSC_0260.JPG",
         "tag": "Family Room",
         "title": "Premium Family Room",
         "description": "Perfect for families with double & single beds, modern facilities.",
@@ -70,7 +70,7 @@
       },
       {
         "slug": "standard",
-        "image": "/images/DSC_0267.jpg",
+        "image": "/images/DSC_0267.JPG",
         "tag": "Deluxe",
         "title": "Double Deluxe Room",
         "description": "Elegant room with luxury bed, modern interior and peaceful stay.",
@@ -97,7 +97,7 @@
     "availableRooms": [
       {
         "slug": "deluxe",
-        "image": "/images/IMG_3471.jpg",
+        "image": "/images/IMG_3471.JPG",
         "tag": "Deluxe",
         "title": "Deluxe Room",
         "description": "Spacious deluxe room with modern interior and luxury feel.",
@@ -113,7 +113,7 @@
       },
       {
         "slug": "family",
-        "image": "/images/IMG_3465.jpg",
+        "image": "/images/IMG_3465.JPG",
         "tag": "Family",
         "title": "Family Room",
         "description": "Perfect for families with multiple beds and full comfort.",
@@ -129,7 +129,7 @@
       },
       {
         "slug": "standard",
-        "image": "/images/DSC_0264.jpg",
+        "image": "/images/DSC_0264.JPG",
         "tag": "Standard",
         "title": "Standard Room",
         "description": "Affordable and comfortable stay for short visits.",
