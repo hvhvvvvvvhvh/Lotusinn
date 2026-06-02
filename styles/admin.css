@@ -802,3 +802,54 @@ h1,h2,h3,h4,h5,h6 {font-weight: 600;}
     max-width: 100%;
   }
 }
+
+.notification-wrapper,
+.profile-wrapper {
+  position: relative;
+}
+
+.admin-circle,
+.admin-avatar {
+  cursor: pointer;
+  border: none;
+}
+
+.dropdown-box {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 220px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+  padding: 15px;
+  z-index: 999;
+}
+
+.dropdown-box h4 {
+  margin-bottom: 12px;
+}
+
+.dropdown-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-box ul li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.dropdown-box a {
+  display: block;
+  padding: 10px 0;
+  color: #222;
+  text-decoration: none;
+  border-bottom: 1px solid #eee;
+}
+
+.dropdown-box a:last-child,
+.dropdown-box ul li:last-child {
+  border-bottom: none;
+}
